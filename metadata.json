@@ -1,0 +1,5 @@
+{
+  "name": "PokeMMO 伤害计算器",
+  "description": "PokeMMO 高级伤害计算工具。支持实时伤害模拟、属性值自定义及预设宝可梦切换。",
+  "requestFramePermissions": []
+}
